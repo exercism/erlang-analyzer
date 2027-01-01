@@ -1,4 +1,4 @@
-FROM hexpm/erlang:29.1-alpine-3.24.2 AS erlang
+FROM hexpm/erlang:29.2-alpine-3.25.1 AS erlang
 
 WORKDIR /app
 ENV REBAR_VERSION=3.22.0
